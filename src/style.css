@@ -1,0 +1,7 @@
+entry {
+    font-size: 24px;
+    border: none;
+}
+entry:focus {
+    outline: none;
+}
